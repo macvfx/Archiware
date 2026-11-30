@@ -41,13 +41,13 @@
     "p5-archive-search": {
       "label": "P5 Archive Search",
       "repo": "macvfx/p5ArchiveSearch",
-      "version": "2.18",
-      "build": "36",
-      "display": "v2.18 build 36",
+      "version": "2.19",
+      "build": "43",
+      "display": "v2.19 build 43",
       "prerelease": false,
-      "tag": "2.18+36",
-      "title": "P5 Archive Search 2.18 (build 36) — beta",
-      "published": "2026-11-18",
+      "tag": "2.19+43",
+      "title": "P5 Archive Search 2.19 (build 43) — beta",
+      "published": "2026-11-30",
       "url": "https://github.com/macvfx/p5ArchiveSearch/releases"
     },
     "p5-archive-browser": {
