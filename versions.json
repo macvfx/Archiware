@@ -5,12 +5,12 @@
     "p5-archive-manager": {
       "label": "P5 Archive Manager CLI",
       "repo": "macvfx/p5ArchiveManager",
-      "version": "3.7.4",
-      "build": "8",
-      "display": "v3.7.4 build 8",
+      "version": "3.7.5",
+      "build": "9",
+      "display": "v3.7.5 build 9",
       "prerelease": false,
-      "tag": "3.7.4+8",
-      "title": "P5 Archive Manager CLI 3.7.4 (build 8) — beta",
+      "tag": "3.7.5+9",
+      "title": "P5 Archive Manager CLI 3.7.5 (build 9) — beta",
       "published": "2026-12-01",
       "url": "https://github.com/macvfx/p5ArchiveManager/releases"
     },
