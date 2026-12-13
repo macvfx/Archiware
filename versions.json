@@ -101,13 +101,13 @@
     "p5-preview-monitor": {
       "label": "P5 Preview Monitor",
       "repo": "macvfx/vid2mos",
-      "version": "0.3.7",
-      "build": "41",
-      "display": "v0.3.7 build 41",
+      "version": "0.3.8",
+      "build": "42",
+      "display": "v0.3.8 build 42",
       "prerelease": true,
-      "tag": "v0.3.7+41",
-      "title": "P5 Preview Monitor 0.3.7 (build 41) — pre-release",
-      "published": "2026-12-12",
+      "tag": "v0.3.8+42",
+      "title": "P5 Preview Monitor 0.3.8 (build 42) — pre-release",
+      "published": "2026-12-13",
       "url": "https://github.com/macvfx/vid2mos/releases"
     },
     "copytrust": {
@@ -209,13 +209,13 @@
     "backuptrust-pro": {
       "label": "BackupTrust Pro",
       "repo": "macvfx/BackupTrust-Pro",
-      "version": "2.12",
-      "build": "33",
-      "display": "v2.12 build 33",
+      "version": "2.13",
+      "build": "34",
+      "display": "v2.13 build 34",
       "prerelease": true,
-      "tag": "2.12+33",
-      "title": "BackupTrust Pro 2.12 (build 33) — beta",
-      "published": "2026-12-06",
+      "tag": "2.13+34",
+      "title": "BackupTrust Pro 2.13 (build 34) — beta",
+      "published": "2026-12-12",
       "url": "https://github.com/macvfx/BackupTrust-Pro/releases"
     },
     "code-project-backup": {
