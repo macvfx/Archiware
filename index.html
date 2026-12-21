@@ -1933,7 +1933,7 @@
                                 <span>📋</span>
                                 <h3>Drop Verify</h3>
                             </div>
-                            <div class="card-meta">macOS 14+ &middot; SwiftUI &middot; <span data-version="drop-verify">v3.0.20 build 138</span></div>
+                            <div class="card-meta">macOS 14+ &middot; SwiftUI &middot; <span data-version="drop-verify">v3.1.2 build 153</span></div>
                             <div class="card-desc">Drag one folder, generate an MHL manifest, contact sheet PDF, and EXIF metadata CSV. Trust artifacts in one step.</div>
                             <a href="#drop-verify">Learn more →</a>
                         </div>
@@ -1943,7 +1943,7 @@
                                 <span>🛡️</span>
                                 <h3>CopyTrust</h3>
                             </div>
-                            <div class="card-meta">macOS 14+ &middot; SwiftUI &middot; <span data-version="copytrust">v3.0.20 build 138</span></div>
+                            <div class="card-meta">macOS 14+ &middot; SwiftUI &middot; <span data-version="copytrust">v3.1.2 build 153</span></div>
                             <div class="card-desc">Multi-source, multi-destination camera card ingest with verification, MHL generation, contact sheets, and session receipts. Makes proxies and archives to P5. On a laptop, a power chip in the bottom bar shows the charge and whether the queue fits the battery; every drive shows how it is connected, and a slow USB 2 port is flagged.</div>
                             <a href="#copytrust">Learn more →</a>
                         </div>
@@ -1996,7 +1996,7 @@
                                 <span>🗂️</span>
                                 <h3>Folder Compare</h3>
                             </div>
-                            <div class="card-meta">macOS 14+ &middot; SwiftUI &middot; <span data-version="folder-copy-compare">v3.0.20 build 138</span></div>
+                            <div class="card-meta">macOS 14+ &middot; SwiftUI &middot; <span data-version="folder-copy-compare">v3.1.2 build 153</span></div>
                             <div class="card-desc">Drop two folders and compare their full file trees using xxHash64. Results show every matched, mismatched, and missing file side-by-side, with P5 stub file cleanup available before final sign-off.</div>
                             <a href="#folder-copy-compare">Learn more →</a>
                         </div>
@@ -2006,7 +2006,7 @@
                                 <span>🗃️</span>
                                 <h3>Subfolder View <span style="font-size:0.75rem; background: rgba(34,211,238,0.2); color: #22d3ee; padding: 2px 8px; border-radius: 10px; font-weight: 700; vertical-align: middle;">NEW</span></h3>
                             </div>
-                            <div class="card-meta"><span data-version="folder-copy-compare">v3.0.20 build 138</span> &middot; Drill-down hash comparison</div>
+                            <div class="card-meta"><span data-version="folder-copy-compare">v3.1.2 build 153</span> &middot; Drill-down hash comparison</div>
                             <div class="card-desc">Compare folders organised into subfolders — camera reels, shoot days, card dumps. See a pass/fail per subfolder, then tap to hash just that pair on demand.</div>
                             <a href="#folder-copy-compare">Learn more →</a>
                         </div>
@@ -2977,8 +2977,8 @@
                 <div class="app-section-content">
                     <div class="app-description">
                         <p>P5 makes previews of archived video on its preview clients, and shows only one counter on the server while it does. P5 Preview Monitor shows the rest: which client is working on which file, what failed and why, and when a batch has stalled. It reads the server's preview counter and each client's <strong>vid2mos</strong> log over SSH.</p>
-                        <p><strong>Fix previews</strong> takes a failed preview to a new one in P5, in one window. Each file shows its next step: <strong>Check in P5</strong> finds its archive entry and whether the source is still on disk; <strong>Restore</strong> brings it back from tape if not; <strong>Retry</strong> makes the preview again on a client, with the ffmpeg build and time limit you choose; <strong>Attach to P5</strong> makes the new preview the archived file's preview, confirmed by reading the entry back. No metadata is written.</p>
-                        <p>Restore and attach change things in P5 and are off until you turn them on in Settings. It is a beta: test on files you can afford to lose. Releases are published in the vid2mos repository, beside the preview script it works with.</p>
+                        <p><strong>Fix previews</strong> takes a failed preview to a new one in P5, in one window. Each file shows its next step: <strong>Check in P5</strong> finds its archive entry and whether the source is still on disk; <strong>Restore</strong> brings it back from tape if not; <strong>Retry</strong> makes the preview again on a client, with the ffmpeg build and time limit you choose; <strong>Review previews + metadata</strong> lets you inspect the generated JPEG and extracted values before applying both together, with readback and staging confirmation. Existing previews and populated fields stay unless replacement is explicit; CopyTrust hashes remain protected.</p>
+                        <p>Restore, preview attachment and metadata Apply change P5 and require explicit enablement or review/confirmation. Direct ffprobe and optional ExifTool extraction run on the preview client and SSH account; Metadata Tools shows detection, versions and setup guidance. It is a beta: test on files you can afford to lose. Releases are published in the vid2mos repository, beside the preview script it works with.</p>
 
                         <div class="features">
                             <div class="feature-card">
@@ -2989,7 +2989,7 @@
                             <div class="feature-card">
                                 <div class="feature-icon">🩺</div>
                                 <h3>Fix Previews</h3>
-                                <p>Check, restore, retry and attach, with each file's next step</p>
+                                <p>Check, restore, generate, then review and apply previews plus metadata</p>
                             </div>
                             <div class="feature-card">
                                 <div class="feature-icon">📼</div>
@@ -3028,12 +3028,13 @@
                             <li>Check in P5: entry, tapes, preview, source on disk</li>
                             <li>Restore to a dated folder or in place</li>
                             <li>Retry with the ffmpeg build and time limit you choose</li>
-                            <li>Attach new previews, confirmed by read-back</li>
+                            <li>Review and apply previews plus metadata, with readback confirmation</li>
+                            <li>Same-client ffprobe/ExifTool extraction and Metadata Tools</li>
                             <li>Receipts kept in a local history</li>
                             <li>Works with vid2mos 1.4.0 and its ffmpeg fallback</li>
                         </ul>
                         <div class="version-info">
-                            <strong>Latest:</strong> <span data-version="p5-preview-monitor">v0.3.10 build 44</span> (Beta &mdash; test only)<br>
+                            <strong>Latest:</strong> <span data-version="p5-preview-monitor">v0.4.0 build 60</span> (Beta &mdash; test only)<br>
                             <strong>Requires:</strong> macOS 14+, SSH key access to the clients<br>
                             <strong>API:</strong> REST /archive/entries, /restore/restoreselections
                         </div>
@@ -3480,7 +3481,7 @@
                             <li>Optional Pushover or webhook push when a folder is done or Drop Verify stops (counts only, never names or paths)</li>
                         </ul>
                         <div class="version-info">
-                            <strong>Latest:</strong> <span data-version="drop-verify">v3.0.20 build 138</span><br>
+                            <strong>Latest:</strong> <span data-version="drop-verify">v3.1.2 build 153</span><br>
                             <strong>Requires:</strong> macOS 14+<br>
                             <strong>Output:</strong> MHL, PDF, CSV
                         </div>
@@ -3640,7 +3641,7 @@
                         <div class="version-info">
                             <strong>Requires:</strong> macOS 14+<br>
                             <strong>Hash:</strong> xxHash64<br>
-                            <strong>Latest:</strong> <span data-version="folder-copy-compare">v3.0.20 build 138</span> — Subfolder Compare
+                            <strong>Latest:</strong> <span data-version="folder-copy-compare">v3.1.2 build 153</span> — Subfolder Compare
                         </div>
                     </div>
                 </div>
@@ -3933,7 +3934,7 @@
                             <li>Interface size 1x to 2x</li>
                         </ul>
                         <div class="version-info">
-                            <strong>Latest:</strong> <span data-version="copytrust">v3.0.20 build 138</span><br>
+                            <strong>Latest:</strong> <span data-version="copytrust">v3.1.2 build 153</span><br>
                             <strong>Requires:</strong> macOS 14+<br>
                             <strong>Hash:</strong> xxHash64 (~9.6 GB/s)
                         </div>
@@ -4040,7 +4041,7 @@
         <div class="container">
             <p>&copy; 2026 code.matx.ca - P5 Archive Tools for macOS & iOS</p>
             <p style="margin-top: 10px;">For support or feedback, reach out via <a href="https://github.com/macvfx" target="_blank">GitHub</a></p>
-            <p style="margin-top: 10px; opacity: 0.7; font-size: 0.9em;">Version numbers on this page are generated from GitHub Releases. Newest release: <span data-generated>2026-12-18</span>.</p>
+            <p style="margin-top: 10px; opacity: 0.7; font-size: 0.9em;">Version numbers on this page are generated from GitHub Releases. Newest release: <span data-generated>2026-12-21</span>.</p>
             <p style="margin-top: 8px;"><a href="https://www.paypal.com/ncp/payment/ZX52VNS49SRZA" target="_blank">Support this project</a></p>
         </div>
     </footer>
