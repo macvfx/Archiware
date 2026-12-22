@@ -17,13 +17,13 @@
     "p5-archive-manager-api": {
       "label": "P5 Archive Manager API",
       "repo": "macvfx/p5ArchiveManager",
-      "version": "4.6.13",
-      "build": "116",
-      "display": "v4.6.13 build 116",
+      "version": "4.7.0",
+      "build": "128",
+      "display": "v4.7.0 build 128",
       "prerelease": false,
-      "tag": "4.6.13+116",
-      "title": "P5 Archive Manager API 4.6.13 (build 116) — beta",
-      "published": "2026-12-02",
+      "tag": "4.7.0+128",
+      "title": "P5 Archive Manager API 4.7.0 (build 128) — beta",
+      "published": "2026-12-22",
       "url": "https://github.com/macvfx/p5ArchiveManager/releases"
     },
     "p5-archive-overview": {
