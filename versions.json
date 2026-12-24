@@ -113,13 +113,13 @@
     "copytrust": {
       "label": "CopyTrust",
       "repo": "macvfx/MHL",
-      "version": "3.1.4",
-      "build": "157",
-      "display": "v3.1.4 build 157",
+      "version": "3.1.5",
+      "build": "163",
+      "display": "v3.1.5 build 163",
       "prerelease": true,
-      "tag": "3.1.4+157",
-      "title": "CopyTrust 3.1.4 (build 157) — beta",
-      "published": "2026-12-22",
+      "tag": "3.1.5+163",
+      "title": "CopyTrust 3.1.5 (build 163) — beta",
+      "published": "2026-12-24",
       "url": "https://github.com/macvfx/MHL#copytrust"
     },
     "drop-verify": {
