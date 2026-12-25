@@ -20,7 +20,7 @@
       "version": "4.8.0",
       "build": "130",
       "display": "v4.8.0 build 130",
-      "prerelease": true,
+      "prerelease": false,
       "tag": "4.8.0+130",
       "title": "P5 Archive Manager API 4.8.0 (build 130) — beta",
       "published": "2026-12-25",
