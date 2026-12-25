@@ -36,7 +36,8 @@ The P5 Health Check script and API based app is in [P5 Health Check](https://git
 - The *P5 Archive Overview app* based on the archive overview REST API script is in [P5 Archive Overview](https://github.com/macvfx/p5ArchiveOverview)
 
 ## P5 Archive Search
-- The *P5 Archive Search app* lets you crawl through your entire archive index via REST API. [P5 Archive Search](https://github.com/macvfx/p5ArchiveSearch)
+- **P5 Archive Search 2.24 (build 62)** browses/searches archive inventory and checks or repairs previews and metadata. Fix All/Fix Selected uses matching originals first, with shared scratch for online restores, saved per-file/batch diagnostics and weekly saved-result reports. FCP proxy links/aliases are not automatically followed; their failure does not prove the referenced media corrupt.
+- [Download 2.24](https://github.com/macvfx/p5ArchiveSearch/releases/tag/2.24%2B62) · [Release notes](https://github.com/macvfx/p5ArchiveSearch/blob/main/release-notes/RELEASE-NOTES-2.24.md) · [User guide](https://github.com/macvfx/p5ArchiveSearch/blob/main/USER_GUIDE.md)
   
 ## 2026 code.matx.ca - P5 Archive Tools for macOS & iOS
 [For feedback, reach out via GitHub](https://github.com/macvfx) and [Support this project by optional donation](https://www.paypal.com/ncp/payment/ZX52VNS49SRZA)
