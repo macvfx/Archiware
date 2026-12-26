@@ -4,7 +4,7 @@ Four Mac apps can put previews and metadata on files in an **Archiware P5** arch
 
 > All four are **beta**. Try a few unimportant files first, and keep your own verified backup.
 
-*Checked 2026-12-26 against CopyTrust 3.1.6, P5 Archive Manager API 4.8.1 (pre-release), P5 Archive Search 2.25 and P5 Preview Monitor 0.4.1.*
+*Checked 2026-12-26 against CopyTrust 3.1.6, P5 Archive Manager API 4.8.1, P5 Archive Search 2.25 and P5 Preview Monitor 0.4.1.*
 
 ## The short answer
 
