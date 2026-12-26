@@ -21,6 +21,10 @@ A quick reference for the macOS tools that work alongside **Archiware P5**. All 
 | **P5 Archive Overview** | See current and past archive jobs and how full each storage pool is, with a saved history you can export to CSV. Watch-only. |
 | **P5 Archive Export** | Pull reports and backups off the P5 server: archive history to CSV with charts (growth, throughput), a per-tape contents list, and a backup of P5's own settings and logs. Can run on a schedule. Window app plus a menu bar version. |
 
+## Previews and metadata
+
+CopyTrust, P5 Archive Manager (API), P5 Archive Search and P5 Preview Monitor can all add them. [Which app for previews and metadata?](P5-previews-and-metadata-which-app.md) compares them by job.
+
 ## Getting media into the archive safely
 
 | App | Use it when you want to… |
@@ -41,6 +45,7 @@ A quick reference for the macOS tools that work alongside **Archiware P5**. All 
 - **"Can I delete this folder?"** → P5 Archive Manager
 - **"Find a file I archived last year."** → P5 Archive Search (or P5 Archive Browser if you need the tape)
 - **"Restore this edit's media."** → P5 Archive Manager (Restore from Project File)
+- **"These files have no preview or metadata."** → [Which app for previews and metadata?](P5-previews-and-metadata-which-app.md)
 - **"Is the P5 server OK?"** → P5 Health Check
 - **"How much did we archive this year?"** → P5 Archive Export or P5 Archive Overview
 - **"Did that copy finish correctly?"** → Folder Copy Compare or MHL Verify
