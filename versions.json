@@ -101,13 +101,13 @@
     "p5-preview-monitor": {
       "label": "P5 Preview Monitor",
       "repo": "macvfx/vid2mos",
-      "version": "0.4.1",
-      "build": "62",
-      "display": "v0.4.1 build 62",
+      "version": "0.4.2",
+      "build": "64",
+      "display": "v0.4.2 build 64",
       "prerelease": true,
-      "tag": "v0.4.1+62",
-      "title": "P5 Preview Monitor 0.4.1 (build 62) — pre-release",
-      "published": "2026-12-24",
+      "tag": "v0.4.2+64",
+      "title": "P5 Preview Monitor 0.4.2 (build 64) — pre-release",
+      "published": "2026-12-26",
       "url": "https://github.com/macvfx/vid2mos/releases"
     },
     "copytrust": {
