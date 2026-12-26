@@ -4,7 +4,7 @@ Four Mac apps can put previews and metadata on files in an **Archiware P5** arch
 
 > All four are **beta**. Try a few unimportant files first, and keep your own verified backup.
 
-*Checked 2026-12-26 against CopyTrust 3.1.6, P5 Archive Manager API 4.8.0, P5 Archive Search 2.25 and P5 Preview Monitor 0.4.1.*
+*Checked 2026-12-26 against CopyTrust 3.1.6, P5 Archive Manager API 4.8.1 (pre-release), P5 Archive Search 2.25 and P5 Preview Monitor 0.4.1.*
 
 ## The short answer
 
@@ -51,7 +51,7 @@ Four Mac apps can put previews and metadata on files in an **Archiware P5** arch
 | **Archives files** | Yes | Yes | No | No |
 | **Makes previews with** | Built-in tools and ffmpeg | Built-in tools and ffmpeg | Built-in tools and ffmpeg | The vid2mos script |
 | **Video preview** | One frame | One frame | One frame | A grid of 12 frames |
-| **Where the frame comes from** | The middle, avoiding black | 10% in, or 30 seconds for long videos | 10% in, or 30 seconds for long videos, avoiding black | Spread across the video |
+| **Where the frame comes from** | The middle, avoiding black | 10% in, or 30 seconds for long videos, avoiding black | 10% in, or 30 seconds for long videos, avoiding black | Spread across the video |
 | **Preview size, long side** | 320, 640 or 1280 | 320, 640 or 1280 | 320, 640 or 1280 | 1280 |
 | **Add missing previews to old files** | No | Yes, if the original is on disk | Yes, and can restore it first | Yes |
 | **Replace a preview** | No | Only when you review a new archive | Yes | Yes |
