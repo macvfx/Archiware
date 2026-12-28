@@ -8,8 +8,8 @@ A quick reference for the macOS tools that work alongside **Archiware P5**. All 
 
 | App | Use it when you want to… |
 |---|---|
-| **P5 Archive Manager** | Drop a folder and see which files are safely archived in P5 (with tape barcode and date). Can archive what's missing, delete local copies only once P5 proves they're archived, and restore a whole project from an editor's timeline (FCPXML, Premiere/Resolve XML, Resolve .drt). Two editions: **CLI** (stable, runs on/near the P5 server) and **API** (newer, works over the network, beta). |
-| **P5 Archive Search** | Browse the archive like a Finder window, search it by name or path, and restore a file or folder. Tells you which tape it needs and whether that tape is loaded. |
+| **P5 Archive Manager** | Drop a folder and see which files are safely archived in P5 (with tape barcode and date). Can archive what's missing, delete local copies only once P5 proves they're archived, and restore a whole project from an editor's timeline (FCPXML, Premiere/Resolve XML, Resolve .drt). Two editions: **CLI** (stable, runs on/near the P5 server) and **API** (newer, works over the network, beta). The API edition can also add previews and metadata as it archives, or fill them in on files already in P5. |
+| **P5 Archive Search** | Browse the archive like a Finder window, search it by name or path, and restore a file or folder. Tells you which tape it needs and whether that tape is loaded. Shows a file's preview and metadata (and plays video previews) before you restore, finds and repairs missing or broken previews, and exports folder, project or tape lists to CSV. |
 | **P5 Archive Browser** | Answer "which LTO tape is this on?" Search across every tape from imported inventory lists, even offline, organise tapes into groups with shelf locations, and restore a folder or project. *(Beta)* |
 | **P5 Search Jumper** | Find a shot by what's on screen or said (using a Jumper analysis cache), then restore just that clip from P5 if it's no longer on disk. *(Beta)* |
 
@@ -18,7 +18,8 @@ A quick reference for the macOS tools that work alongside **Archiware P5**. All 
 | App | Use it when you want to… |
 |---|---|
 | **P5 Health Check** | Keep an eye on one or more P5 servers: running and failed jobs, drives needing cleaning, tape status, licences. Mac window, menu bar, and iPhone apps. Watch-only; it never changes anything. |
-| **P5 Archive Overview** | See current and past archive jobs and how full each storage pool is, with a saved history you can export to CSV. Watch-only. |
+| **P5 Archive Overview** | See current and past archive jobs and how full each storage pool is, with a saved history you can export to CSV. Can fill in a job's missing folder, pool and tape details. Watch-only. |
+| **P5 Preview Monitor** | See what P5's preview clients are working on and which previews failed, then fix them in one window: restore the file from tape if needed, make the preview again, and attach it in P5. *(Beta)* |
 | **P5 Archive Export** | Pull reports and backups off the P5 server: archive history to CSV with charts (growth, throughput), a per-tape contents list, and a backup of P5's own settings and logs. Can run on a schedule. Window app plus a menu bar version. |
 
 ## Previews and metadata
